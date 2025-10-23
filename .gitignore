@@ -1,0 +1,17 @@
+# Virtual environment
+myenv/
+
+# Ignore chat files
+Sample Chat.zip
+Chat.txt
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+
+# Distribution / packaging
+build/
+dist/
+
+# IDE/editor files
+.vscode/
